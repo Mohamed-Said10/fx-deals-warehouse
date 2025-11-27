@@ -1,0 +1,72 @@
+[
+  {
+    "dealUniqueId": "FX-2024-001",
+    "fromCurrencyIsoCode": "USD",
+    "toCurrencyIsoCode": "EUR",
+    "dealTimestamp": "2024-01-15T10:30:00Z",
+    "dealAmount": 1000000.50
+  },
+  {
+    "dealUniqueId": "FX-2024-002",
+    "fromCurrencyIsoCode": "GBP",
+    "toCurrencyIsoCode": "JPY",
+    "dealTimestamp": "2024-01-15T11:00:00Z",
+    "dealAmount": 500000.00
+  },
+  {
+    "dealUniqueId": "FX-2024-003",
+    "fromCurrencyIsoCode": "EUR",
+    "toCurrencyIsoCode": "CHF",
+    "dealTimestamp": "2024-01-15T12:15:00Z",
+    "dealAmount": 750000.25
+  },
+  {
+    "dealUniqueId": "FX-2024-004",
+    "fromCurrencyIsoCode": "CAD",
+    "toCurrencyIsoCode": "USD",
+    "dealTimestamp": "2024-01-15T13:45:00Z",
+    "dealAmount": 250000.00
+  },
+  {
+    "dealUniqueId": "FX-2024-005",
+    "fromCurrencyIsoCode": "AUD",
+    "toCurrencyIsoCode": "NZD",
+    "dealTimestamp": "2024-01-15T14:30:00Z",
+    "dealAmount": 100000.75
+  },
+  {
+    "dealUniqueId": "FX-2024-006",
+    "fromCurrencyIsoCode": "CHF",
+    "toCurrencyIsoCode": "SEK",
+    "dealTimestamp": "2024-01-15T15:00:00Z",
+    "dealAmount": 350000.00
+  },
+  {
+    "dealUniqueId": "FX-2024-007",
+    "fromCurrencyIsoCode": "CNY",
+    "toCurrencyIsoCode": "USD",
+    "dealTimestamp": "2024-01-15T16:20:00Z",
+    "dealAmount": 2000000.00
+  },
+  {
+    "dealUniqueId": "FX-2024-008",
+    "fromCurrencyIsoCode": "SGD",
+    "toCurrencyIsoCode": "MYR",
+    "dealTimestamp": "2024-01-15T17:10:00Z",
+    "dealAmount": 150000.50
+  },
+  {
+    "dealUniqueId": "FX-2024-009",
+    "fromCurrencyIsoCode": "HKD",
+    "toCurrencyIsoCode": "USD",
+    "dealTimestamp": "2024-01-15T18:00:00Z",
+    "dealAmount": 800000.00
+  },
+  {
+    "dealUniqueId": "FX-2024-010",
+    "fromCurrencyIsoCode": "NOK",
+    "toCurrencyIsoCode": "EUR",
+    "dealTimestamp": "2024-01-15T19:30:00Z",
+    "dealAmount": 450000.25
+  }
+]
